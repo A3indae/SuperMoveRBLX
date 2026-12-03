@@ -1,0 +1,17 @@
+# Roblox place/model files (this repo is a code snapshot)
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.rbxl.lock
+*.rbxlx.lock
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Local tool settings
+.claude/settings.local.json
